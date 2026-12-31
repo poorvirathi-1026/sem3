@@ -1,0 +1,1 @@
+const http=require('http');http.createServer((req,res)=>{res.writeHead(200,{'Content-Type':'text/plain','X-Demo':'Patchday'});res.end('Hello World')}).listen(3001,()=>console.log('http://localhost:3001'));
